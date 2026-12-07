@@ -1,6 +1,7 @@
 ---
 title: "Freehand实测更省钱、效果也一致"
 date: 2026-12-07 11:16:55 +0800
+categories: [工具]
 ---
 
 我平时用 Codex。看到微软的 [Freehand](https://github.com/microsoft/FreeHand) 把工具做得这么简单：短提示、一个 Bash，让模型自己整理上下文，我有点好奇。少给模型一些东西，它真的能把活做完，还是只是省了点 token，漏掉的坑最后得我自己找？
